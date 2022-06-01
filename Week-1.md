@@ -1,1 +1,1 @@
-Ontwerp , koppelen aan Prismic, data ophalen
+Ontwerp , koppelen aan Prismic, data ophalen, detail page
