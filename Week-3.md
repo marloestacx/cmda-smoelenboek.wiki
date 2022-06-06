@@ -1,0 +1,1 @@
+2 versies detail pagina gemaakt in Figma
