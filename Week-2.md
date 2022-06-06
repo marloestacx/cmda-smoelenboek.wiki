@@ -1,4 +1,4 @@
-Lijstjes toegevoegd, filter
+Lijstjes toegevoegd, filter, search function
 
 ## Code Review
 * Code convenites
