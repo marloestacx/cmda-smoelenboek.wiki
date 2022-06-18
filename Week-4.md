@@ -20,6 +20,15 @@ function letterClicked(clicked_id) {
 }
 ```
 
+Door het testen op het grote scherm kwamen we erachter dat als je te lang drukte de content op het scherm geselecteerd werd, dit heb ik uit gezet waardoor je ook geen rechtermuisknop meer kunt gebruiken.
+
+```js 
+// disable long press
+window.oncontextmenu = function () {
+  return false;
+};
+```
+
 Feedback van de code review
 * Voornaam groter
 * Filteren op uiterlijk
