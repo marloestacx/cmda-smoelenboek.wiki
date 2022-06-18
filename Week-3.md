@@ -1,4 +1,6 @@
-2 versies detail pagina gemaakt in Figma, docenten sorteren op achternaam, knoppen om scherm omhoog te verplaatsen, header weg, knoppen onderaan, nieuwe detail pagina met vergelijkbare docenten
+2 versies detail pagina gemaakt in Figma, docenten sorteren op achternaam, knoppen om scherm omhoog te verplaatsen, header weg, knoppen onderaan, nieuwe detail pagina met vergelijkbare docenten.
+
+De server.js pagina heb ik ingedeeld in routes waardoor we makkelijker samen aan het project kunnen werken, zo blijft de server.js pagin ook overzichtelijker. 
 
 Bovenaan de pagina heb ik een stuk witruimte geplaatst zodat je de content omlaag kan scrollen en dat mensen in een rolstoel ook bij de bovenste rij docenten kunnen. Wanneer je de pagina laadt scrollt deze automatisch omlaag naar de bovenste rij met docenten.
 
