@@ -12,3 +12,15 @@ Feedback van de design review
 * Popup rechts
 * Detail pagina styling
 * Styling footer
+
+Feedback opdrachtgever
+* letters grid view namen kleiner
+* Kleuren testen met studenten
+* catalog kan naast elkaar, hoeft niet
+* Blinde mensen kunnen we niet naar kijken
+* Bug fixen (omhoog/omlaag op catalog, vinger op t scherm houden enz)
+* Focus state op letter bij catalog in footer
+* "aanwezig" in popup veranderen naar "beschikbaar op"
+* Vergelijkbare docenten veranderen in andere docenten
+* terugknop zodat je van detail af kan gaan
+* settimeout toevoegen
