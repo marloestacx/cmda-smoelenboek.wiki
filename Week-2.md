@@ -1,22 +1,20 @@
 Lijstjes toegevoegd, filter, search function
 
-## Code Review
+Feedback code review
 * Code convenites
 * Post naar api kan wel
 * login niet maken maar faken
 * components (atomic design??)
+* PE - visie op websites maken
 
-PE - visie op websites maken
-
-## Design Review
+Feedback design review
 * 100 docenten toevoegen
 * wat kunnen docenten / studenten ermee
 * testen op groot scherm
 * filteren / sorteren 
 * Expertise 
 
-## Gesprek met opdrachtgever
-Deze feedback hebben we gekregen tijdens het gesprek met de opdracht gever
+Feedback opdrachtgever
 * Foto met actie
 * Meerdere foto’s
 * Dagen werken in rooster invullen
