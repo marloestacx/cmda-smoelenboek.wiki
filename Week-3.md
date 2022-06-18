@@ -1,5 +1,22 @@
 2 versies detail pagina gemaakt in Figma
 
+Feedback codereview
+* console log opruimen bijvoorbeeld in client.js
+* geen javascript in html zoals voor de button
+* Code cleanup 
+
+Feedback design review
+* Feedback voor de gebruik bij het zoeken 
+* Zien waar gebruiker op zoekt
+* Feedback als er niks gevonden is
+
+Feedback opdrachtgever
+* catelogus als overview (docenten waar de voornaam begint bij a in vakje a, b bij b enz)anders vasilis lijst waar de naam niet onder de foto staat maar bijv op achterkant en omdraait?specialisaties (Lijst mitzy)pop-up (weinig info) en detail pagina (alle info) samen1 account op prismic is geen probleem
+* rooster website gebruiken als dataset voor info over het rooster van de docentenmax 20 dingen mogen aangevinkt worden (misschien als cmda ophalen als alle roosters)
+* Agenda feature, bijvoorbeeld gastsprekers die handig zijn voor andere jaren
+
+
+
 ![week3](https://user-images.githubusercontent.com/24413936/174431492-4cb81c49-6b8e-47fc-9d8e-8a0a7959d1aa.png)
 
 ![week3 1](https://user-images.githubusercontent.com/24413936/174431475-4e3e59e1-6af1-4410-ba78-7360dd90cde9.png)
