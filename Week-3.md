@@ -1,5 +1,41 @@
 2 versies detail pagina gemaakt in Figma, docenten sorteren op achternaam, knoppen om scherm omhoog te verplaatsen, header weg, knoppen onderaan, nieuwe detail pagina met vergelijkbare docenten
 
+Bovenaan de pagina heb ik een stuk witruimte geplaatst zodat je de content omlaag kan scrollen en dat mensen in een rolstoel ook bij de bovenste rij docenten kunnen. Wanneer je de pagina laadt scrollt deze automatisch omlaag naar de bovenste rij met docenten.
+
+``` js 
+if (
+  window.location.pathname === "/" ||
+  window.location.pathname === "/catalog" ||
+  window.location.pathname === "/overview" ||
+  window.location.pathname === "/search" ||
+  window.location.pathname === "/filter"
+) {
+  window.onload = () => {
+    window.scrollTo({
+      top: 850,
+      behavior: "smooth",
+    });
+  };
+}
+```
+
+Met de knoppen kan je vervolgens om hoog of omlaag scrollen
+``` js 
+function up() {
+  document.querySelector("html").scrollBy({
+    top: -170,
+    behavior: "smooth",
+  });
+}
+
+function down() {
+  document.querySelector("html").scrollBy({
+    top: 170,
+    behavior: "smooth",
+  });
+}
+```
+
 Feedback codereview
 * console log opruimen bijvoorbeeld in client.js
 * geen javascript in html zoals voor de button
