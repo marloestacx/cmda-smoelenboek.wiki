@@ -1,4 +1,4 @@
-2 versies detail pagina gemaakt in Figma, docenten sorteren op achternaam, knoppen om scherm omhoog te verplaatsen, header weg, knoppen onderaan, nieuwe detail pagina. 
+2 versies detail pagina gemaakt in Figma, docenten sorteren op achternaam, knoppen om scherm omhoog te verplaatsen, header weg, knoppen onderaan, nieuwe detail pagina met vergelijkbare docenten
 
 Feedback codereview
 * console log opruimen bijvoorbeeld in client.js
