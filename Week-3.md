@@ -4,6 +4,26 @@ Deze week heb ik 2 versies van de detail pagina in Figma gemaakt, vervolgens hee
 
 <img src="https://user-images.githubusercontent.com/24413936/174477886-f393daad-c2f2-4ed1-96e9-42d061ad879e.png" width="300">
 
+9 vergelijkbare docenten ophalen 
+
+``` js 
+let relatedTeachers = [];
+
+  teachers.forEach((docent) => {
+    if (docent.data.naam[0].text !== document.data.naam[0].text) {
+      if (document.data.specaliteit == docent.data.specaliteit) {
+        relatedTeachers.push({
+          docent: docent,
+        });
+      }
+    }
+  });
+
+  // get 9 random teachers
+  const random = relatedTeachers.sort(() => 0.5 - Math.random());
+  relatedTeachers = random.slice(0, 9);
+```
+
 Docenten worden nu gesorteerd op achternaam op het home scherm. De header heb ik weggehaald en alle navigatie is verplaatst naar de footer. 
 
 De server.js pagina heb ik ingedeeld in routes waardoor we makkelijker samen aan het project kunnen werken, zo blijft de server.js pagin ook overzichtelijker. 
