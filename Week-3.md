@@ -1,8 +1,8 @@
 Deze week heb ik 2 versies van de detail pagina in Figma gemaakt, vervolgens heeft Roel het pop up idee uitgewerkt en ik het idee met vergelijkbare docenten ernaast. 
 
-<img src="https://user-images.githubusercontent.com/24413936/174477890-3822374d-06b3-4e70-9039-026917d99ba5.png" width="500">
+<img src="https://user-images.githubusercontent.com/24413936/174477890-3822374d-06b3-4e70-9039-026917d99ba5.png" width="300">
 
-<img src="https://user-images.githubusercontent.com/24413936/174477886-f393daad-c2f2-4ed1-96e9-42d061ad879e.png" width="500">
+<img src="https://user-images.githubusercontent.com/24413936/174477886-f393daad-c2f2-4ed1-96e9-42d061ad879e.png" width="300">
 
 Docenten worden nu gesorteerd op achternaam op het home scherm. De header heb ik weggehaald en alle navigatie is verplaatst naar de footer. 
 
