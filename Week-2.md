@@ -1,4 +1,4 @@
-Lijstjes toegevoegd, filter, search function
+Deze week heb ik lijstjes toegevoegd aan prismic, de docenten kunnen zelf uit een paar lijstjes kiezen. Ook heb ik een filter en zoek functie toegevoegd.
 
 Feedback code review
 * Code convenites
