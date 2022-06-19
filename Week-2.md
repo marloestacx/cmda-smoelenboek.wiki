@@ -6,7 +6,7 @@ Filteren op specialiteit
   let docenten = [];
   //get all teachers with chosen category
   document.forEach((docent) => {
-    if (docent.data. specialiteit.includes(req.query.category)) {
+    if (docent.data.specialiteit.includes(req.query.category)) {
       docenten.push({
         docent: docent,
       });
