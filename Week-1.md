@@ -1,6 +1,6 @@
 Op de eerste dag hadden wij een gesprek met de opdrachtgever waarin de opdracht duidelijker werd gemaakt. We hadden wat vragen voorbereid die beantwoord zijn. 
 
-* Wat is uw ideaal beeld? 
+**Wat is uw ideaal beeld? **
 
 Eerst naast de deur waar ze bij zouden zitten afbeelding van de docent 
 Wie is deze docent, informatie tonen, feitjes zoals welke vakken maar kan ook vrijere velden zoals Sanne met CSS portretten 
@@ -11,11 +11,11 @@ Aan studenten en docenten vragen
 Mobiel kan maar hoeft niet 
 
 
-* Wij hebben 3 user story's gekregen, wilt u dat wij deze alle drie voltooien? 
+**Wij hebben 3 user story's gekregen, wilt u dat wij deze alle drie voltooien? **
 
 Uitgangspunten, in overleg sterkere user story  
 
-* Is het af of is het een prototype? 
+**Is het af of is het een prototype? **
 
 Hoeft niet af maar is wel “te gek” als het werkt 
 
