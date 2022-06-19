@@ -1,4 +1,4 @@
-2 versies detail pagina gemaakt in Figma, docenten sorteren op achternaam, knoppen om scherm omhoog te verplaatsen, header weg, knoppen onderaan, nieuwe detail pagina met vergelijkbare docenten.
+Deze week heb ik 2 versies van de detail pagina in Figma gemaakt, vervolgens heeft Roel het pop up idee uitgewerkt en ik het idee met vergelijkbare docenten ernaast. Docenten worden nu gesorteerd op achternaam op het home scherm. De header heb ik weggehaald en alle navigatie is verplaatst naar de footer. 
 
 De server.js pagina heb ik ingedeeld in routes waardoor we makkelijker samen aan het project kunnen werken, zo blijft de server.js pagin ook overzichtelijker. 
 
