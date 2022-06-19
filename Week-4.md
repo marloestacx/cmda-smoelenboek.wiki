@@ -52,3 +52,18 @@ Feedback opdrachtgever
 * Vergelijkbare docenten veranderen in andere docenten
 * terugknop zodat je van detail af kan gaan
 * settimeout toevoegen
+
+![week4](https://user-images.githubusercontent.com/24413936/174478155-77f23ab0-125f-4421-a503-84f60a0ba04e.png)
+
+![week4 1](https://user-images.githubusercontent.com/24413936/174478140-72261c00-6e5f-4bdb-997a-89e732b13523.png)
+
+![week4 2](https://user-images.githubusercontent.com/24413936/174478142-732adef6-45c3-4ed4-bb43-ddc1a399bc06.png)
+
+![week4 3](https://user-images.githubusercontent.com/24413936/174478143-4b5559f1-dac3-480b-aa9f-d0bafc8bcd8c.png)
+
+![week4 4](https://user-images.githubusercontent.com/24413936/174478145-e6b6e99c-1bac-409d-9d30-676a3ac7dbd8.png)
+
+![week4 5](https://user-images.githubusercontent.com/24413936/174478148-1d6302b5-0ee3-4379-b241-a42806b0fe1d.png)
+
+![week4 6](https://user-images.githubusercontent.com/24413936/174478153-61988168-caaf-4bc4-8c1e-0b393683b130.png)
+
