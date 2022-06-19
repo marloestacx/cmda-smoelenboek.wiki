@@ -1,5 +1,19 @@
 Deze week heb ik lijstjes toegevoegd aan prismic, de docenten kunnen zelf uit een paar lijstjes kiezen. Ook heb ik een filter en zoek functie toegevoegd.
 
+Filteren op specialiteit 
+
+``` js
+  let docenten = [];
+  //get all teachers with chosen category
+  document.forEach((docent) => {
+    if (docent.data. specialiteit.includes(req.query.category)) {
+      docenten.push({
+        docent: docent,
+      });
+    }
+  });
+```
+
 Feedback code review
 * Code convenites
 * Post naar api kan wel
